@@ -16,7 +16,7 @@ On first run, the desktop app creates or restores a vault with only a GitHub sig
 | `native-host` | Local Native Messaging connector for extensions. |
 | `web` | Static landing page and generator of the Worker that publishes it. |
 
-To develop on Linux, install Node.js, pnpm, Go 1.26+, GNU `pass`, GPG, GTK4 and WebKitGTK 6.0. The desktop uses Wails 3.0.0 with its default GTK4 backend; see [Wails](https://v3.wails.io/getting-started/installation/) Linux dependencies. In the repository root:
+To develop on Linux, install Node.js, pnpm, Go 1.26+, GNU `pass`, GPG, GTK4 and WebKitGTK 6.0. The desktop uses Wails 3.1.0 with its default GTK4 backend; see [Wails](https://v3.wails.io/getting-started/installation/) Linux dependencies. In the repository root:
 
 ```bash
 pnpm install
